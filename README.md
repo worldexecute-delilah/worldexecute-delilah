@@ -17,6 +17,6 @@ Here are some ideas to get you started:
 
 <p align=center> <img src=https://files.catbox.moe/azmmom.gif> </p>
 
-<p align=center style="line-height: 1.0;" > ✿ 𓂃 ꜱᴇᴛ ᴜᴘ ᴏᴜʀ ɴᴇᴡ ᴡᴏʀʟᴅ <br>  ⠀ ⠀  ◐⊹． ‿‿   ╳╳  ᴀɴᴅ ʟᴇᴛ'ꜱ ʙᴇɢɪɴ ᴛʜᴇ ꜱɪᴍᴜʟᴀᴛɪᴏɴ ⊃ </p>
+<p align=center style="line-height: 1.0;" > <img src=https://i.imgur.com/vVs2Pjd.gif width="13" height="13"> 𓂃 ꜱᴇᴛ ᴜᴘ ᴏᴜʀ ɴᴇᴡ ᴡᴏʀʟᴅ  <br>  ⠀ ⠀  ◐⊹． ‿‿   ╳╳  ᴀɴᴅ ʟᴇᴛ'ꜱ ʙᴇɢɪɴ ᴛʜᴇ ꜱɪᴍᴜʟᴀᴛɪᴏɴ ⊃ </p>
 
 
