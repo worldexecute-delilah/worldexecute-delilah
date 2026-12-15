@@ -15,5 +15,8 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-<p align=center> <img src=https://files.catbox.moe/azmmom.gif> <p align="center">
+<p align=center> <img src=https://files.catbox.moe/azmmom.gif> </p>
+
+<p align=center> 𖡎  𓂋 ꜱᴇᴛ ᴜᴘ ᴏᴜʀ ɴᴇᴡ ᴡᴏʀʟᴅ </p>
+<p align=center> ⠀ ⠀ ฺ ᴀɴᴅ ʟᴇᴛ'ꜱ ʙᴇɢɪɴ ᴛʜᴇ ꜱɪᴍᴜʟᴀᴛɪᴏɴ </p>
 
