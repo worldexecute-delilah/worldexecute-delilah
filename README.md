@@ -23,7 +23,7 @@ Here are some ideas to get you started:
 
 <!--main graphic+blinkies-->
 <p align="center"> <img src="https://files.catbox.moe/80pz19.png" width="500"></p>
-<p align=center> <img src=https://files.catbox.moe/azmmom.gif> </p>
+<p align=center> <img src=https://files.catbox.moe/azmmom.gif>  <img src=https://64.media.tumblr.com/effa9db3f54e36dbac9404c9da17d280/789fd83b513178a3-78/s250x400/846510a6ea7d016b1e37df188dd5d466b54b301a.gifv> </p>
 
 <!--main info section-->
 <p align="center"> ᴅᴇʟɪʟᴀʜ <img src="https://64.media.tumblr.com/78d664c228fc2fd57f8512366060af64/20435b8544587f87-f8/s75x75_c1/bce7b8234685ff16c1086df2a823079e198eb399.gifv"width="13" height="13"> ʏᴜᴠᴀ </p>
