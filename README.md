@@ -22,8 +22,9 @@ Here are some ideas to get you started:
 <!--intro line-->
 <p align=center style="line-height: 1.0;" > <img src=https://i.imgur.com/vVs2Pjd.gif width="13" height="13"> 𓂃 ꜱᴇᴛ ᴜᴘ ᴏᴜʀ ɴᴇᴡ ᴡᴏʀʟᴅ  <br>  ⠀ ⠀  ◐⊹． ‿‿   ╳╳  ᴀɴᴅ ʟᴇᴛ'ꜱ ʙᴇɢɪɴ ᴛʜᴇ ꜱɪᴍᴜʟᴀᴛɪᴏɴ ⊃ </p>
 
-<!--main graphic+blinkies-->
+<!--main graphic+viewing score-->
 <p align="center"> <img src="https://files.catbox.moe/80pz19.png" width="500"></p>
+<p align=center> <img src=https://komarev.com/ghpvc/?username=worldexecute-delilah&color=5D3FD3&style=flat-square&label=tapes&base=10>
 
 <!--main info section-->
 <p align="center" style="line-height: 1.0;">  ⠀ જ⁀➴ ᴅᴇʟɪʟᴀʜ <img src="https://64.media.tumblr.com/78d664c228fc2fd57f8512366060af64/20435b8544587f87-f8/s75x75_c1/bce7b8234685ff16c1086df2a823079e198eb399.gifv"width="13" height="13"> ʏᴜᴠᴀ ꒦︶꒷꒦︶ ᴀɴʏ ᴘʀɴꜱ !! 𓂃 . 9ᴛᴇᴇɴ <br> ᴄʟɪᴄᴋ ᴛʜᴇ ɴᴜᴍʙᴇʀꜱ ꜰᴏʀ ᴍᴏʀᴇ ɪɴꜰᴏʀᴍᴀᴛɪᴏɴ <img src="https://64.media.tumblr.com/6a288dc8ad19b5e330323202a3ce875e/20435b8544587f87-1d/s75x75_c1/146c0f0a1caa63c6669a68537421aeb77252844d.gifv"width="13" height="13">
